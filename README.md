@@ -25,8 +25,8 @@ each project at a high level.
 
 **NEOM (2021 to 2026), on Palantir Foundry**
 
-- **[ESRA](https://www.hisham-alhussain.dev/work/esra)**, Environmental
-  Sustainability and Reporting Application (led and built): replaced manual
+- **[ESRA](https://www.hisham-alhussain.dev/work/esra)**, Environmental &
+  Social Responsibility Application (led and built): replaced manual
   review of contractors' monthly environmental Excel submissions with a guided
   flow that validates data at upload. Reporting time went from about 4 weeks to
   about 1 hour, and it became the standard procedure for all 800 contractors.
