@@ -18,16 +18,38 @@ reminders and hands off to staff.
 - Exactly-once reminder sending, tested with two concurrent schedulers
 - 292 unit and integration tests, `mypy --strict` clean
 
-## AI work at past employers
+## Work at past employers
 
-These were built for employers, so the code isn't public. The case studies on
-my site describe them at a high level.
+This was built for my employers, so the code isn't public. My site describes
+each project at a high level.
 
-- **EnviroGPT, NEOM (2024 to 2026):** a retrieval-augmented chatbot that answers
-  environment teams' questions from NEOM's own documentation.
-  [Case study](https://www.hisham-alhussain.dev/work/envirogpt)
-- **HR agent, EPAM (2026):** DevOps and deployment lead; I developed the
-  agent's speech-to-text feature.
+**NEOM (2021 to 2026), on Palantir Foundry**
+
+- **[ESRA](https://www.hisham-alhussain.dev/work/esra)**, Environmental
+  Sustainability and Reporting Application (led and built): replaced manual
+  review of contractors' monthly environmental Excel submissions with a guided
+  flow that validates data at upload. Reporting time went from about 4 weeks to
+  about 1 hour, and it became the standard procedure for all 800 contractors.
+  Ontology, data pipelines, Python and PySpark transforms, Workshop and Slate
+  apps, and a custom front end.
+- **[Tender360](https://www.hisham-alhussain.dev/work/tender360)**, AI tender
+  summaries for the Deputy CEO's Office: LLM-generated executive summaries of
+  tender documents so the tender committee can review tenders quickly. I
+  chunked and indexed the documents for search, ran Llama on Groq, designed the
+  prompts, and validated summaries against the sources with rule checks, alerts
+  and human review, tracking accuracy and hallucination rates.
+- **[EnviroGPT](https://www.hisham-alhussain.dev/work/envirogpt)**, the
+  environment team's generative-AI assistant: designed the chunking and
+  indexing of environmental documents and regulations for a RAG pipeline, chose
+  Llama on Groq for fast, low-cost inference, built the validation layer, and
+  evaluated answers against a test set written by the environment team. It
+  became the team's central source for environmental queries, cutting the time
+  spent by about 90%.
+
+**EPAM (2026)**
+
+- **HR agent:** DevOps and deployment lead; I developed the agent's
+  speech-to-text feature.
 
 ## Elsewhere
 
